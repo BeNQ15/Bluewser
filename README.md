@@ -9,5 +9,6 @@
 **• Прочее штуки.**
 Все расширения api из Webview Extensions доступны тут [расширения api из WebView Extensions](https://github.com/BeNQ15/Bluewser/releases/tag/WVE).
 
-## P.s Весь браузер, сайт, расширения и коды сделаны с ИИ!!! 
+### P.s Chrome, Opera Extensions не все заработают в Bluewser (Wechr) браузере! Где-то поможет ИИ. 
+## Весь браузер, сайт, расширения и коды сделаны с ИИ!!! 
 
